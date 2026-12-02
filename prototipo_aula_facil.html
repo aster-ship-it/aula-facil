@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AULA FÁCIL | Aprende a usar tu aula virtual</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--cyan:#35b8c8;--pale:#eef7fb;--ink:#183247;--muted:#607789;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fafc;line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid #dce8ef;backdrop-filter:blur(10px)}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;color:var(--navy);font-size:1.12rem;letter-spacing:.3px}.brand span{color:var(--cyan)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{font-size:.9rem;text-decoration:none;color:var(--muted);font-weight:700}nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(125deg,#102a43 0%,#1769aa 65%,#35b8c8 120%);color:white;padding:76px 22px 82px}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.15);padding:7px 12px;border-radius:30px;font-size:.82rem;font-weight:700}
+h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.04;margin:18px 0}.hero p{max-width:620px;color:#e5f5ff;font-size:1.12rem}
+.btn{display:inline-block;background:var(--cyan);color:#082b40;text-decoration:none;padding:13px 20px;border-radius:10px;font-weight:800;border:0;cursor:pointer}.btn.secondary{background:white;color:var(--blue);margin-left:8px}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:26px;box-shadow:0 18px 45px #09263d55}
+.hero-card .bigicon{font-size:4.3rem}.hero-card h3{margin:8px 0}.hero-card p{font-size:.96rem;margin:0}
+.wrap{max-width:1120px;margin:auto;padding:62px 22px}.section-head{max-width:720px;margin-bottom:28px}.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;color:var(--navy);margin:8px 0 12px}.lead{color:var(--muted);font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e0eaf0;border-radius:17px;padding:22px;box-shadow:0 8px 24px #163c5510}.icon{font-size:2rem}.card h3{margin:10px 0 6px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.problem{background:var(--pale)}.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.callout{background:white;border-left:5px solid var(--cyan);padding:22px;border-radius:12px}.steps{counter-reset:step}.step{display:flex;gap:14px;margin:17px 0}.num{flex:0 0 36px;height:36px;border-radius:50%;background:#dff5f7;color:#08798a;font-weight:800;display:grid;place-items:center}
+.assistant{background:linear-gradient(135deg,#eaf6fb,#f3fbfc)}.chatbox{max-width:760px;background:white;border:1px solid #d8e8ef;border-radius:20px;padding:24px;box-shadow:0 15px 40px #12354a12}
+.chat-title{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e6eef2;padding-bottom:16px;margin-bottom:18px}.bot{width:46px;height:46px;border-radius:14px;background:var(--blue);color:white;display:grid;place-items:center;font-size:1.5rem}.chat-title small{display:block;color:var(--muted)}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.option{padding:13px;text-align:left;background:#f4f9fc;border:1px solid #dce9ef;border-radius:10px;cursor:pointer;color:var(--ink);font-weight:700}.option:hover{border-color:var(--cyan);background:#eaf9fa}
+.reply{display:none;background:#edf8fb;border-radius:12px;padding:16px;margin-top:14px}.reply.show{display:block}.reply strong{color:var(--navy)}
+.note{font-size:.85rem;color:var(--muted);margin-top:12px}
+footer{background:var(--navy);color:#dcebf4;padding:32px 22px;text-align:center}footer strong{color:white}
+.tag{display:inline-block;border-radius:30px;padding:5px 10px;background:#e5f6f7;color:#08798a;font-size:.78rem;font-weight:800}
+@media(max-width:760px){.hero-inner,.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.options{grid-template-columns:1fr}nav{gap:10px}nav a{font-size:.78rem}.hero{padding-top:52px}.btn.secondary{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">AULA <span>FÁCIL</span></div><nav><a href="#inicio">Inicio</a><a href="#problema">Problema</a><a href="#solucion">Solución</a><a href="#guias">Guías</a><a href="#asistente">Asistente IA</a></nav></div></header>
+
+<section class="hero" id="inicio"><div class="hero-inner">
+<div><span class="eyebrow">APRENDIZAJE DIGITAL SIN COMPLICACIONES</span><h1>Tu aula virtual,<br>más fácil.</h1><p>Una propuesta educativa que orienta a estudiantes universitarios para utilizar mejor las plataformas virtuales de aprendizaje, con guías sencillas y apoyo de inteligencia artificial.</p><a class="btn" href="#asistente">Probar el asistente</a><a class="btn secondary" href="#problema">Conocer el proyecto</a></div>
+<div class="hero-card"><div class="bigicon">💻✨</div><span class="tag">Proyecto académico</span><h3>Aprende paso a paso</h3><p>Encuentra materiales, participa en foros y entrega tus actividades con mayor confianza.</p></div>
+</div></section>
+
+<section class="wrap" id="problema"><div class="section-head"><span class="kicker">01 · La problemática</span><h2>¿Por qué algunos estudiantes tienen dificultades?</h2><p class="lead">El uso de un aula virtual puede resultar complicado cuando no se conocen sus herramientas o no se recibe orientación suficiente.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🧭</div><h3>Desconocimiento</h3><p>Dificultad para ubicar cursos, materiales, actividades y calificaciones.</p></div>
+<div class="card"><div class="icon">📤</div><h3>Entrega de actividades</h3><p>Inseguridad al adjuntar archivos, enviar tareas o comprobar que se registraron.</p></div>
+<div class="card"><div class="icon">💬</div><h3>Participación</h3><p>Dudas para intervenir en foros, comunicarse y aprovechar los recursos del curso.</p></div>
+</div></section>
+
+<section class="problem"><div class="wrap split"><div><span class="kicker">02 · Nuestra propuesta</span><h2>Orientación clara, a tu ritmo</h2><p class="lead">AULA FÁCIL propone reunir tutoriales breves y un asistente demostrativo que explique las tareas frecuentes con instrucciones fáciles de seguir.</p><div class="callout"><strong>Objetivo:</strong> facilitar el uso de las plataformas virtuales y promover mayor autonomía en el aprendizaje universitario.</div></div>
+<div class="card"><h3>¿Qué ofrece la propuesta?</h3><div class="steps"><div class="step"><div class="num">1</div><div><strong>Guías paso a paso</strong><br><span class="note">Instrucciones para las funciones más utilizadas.</span></div></div><div class="step"><div class="num">2</div><div><strong>Asistente de orientación</strong><br><span class="note">Respuestas iniciales a dudas frecuentes.</span></div></div><div class="step"><div class="num">3</div><div><strong>Aprendizaje autónomo</strong><br><span class="note">Recursos disponibles para consultar cuando se necesiten.</span></div></div></div></div>
+</div></section>
+
+<section class="wrap" id="solucion"><div class="section-head"><span class="kicker">03 · ¿Cómo ayuda?</span><h2>Un recorrido sencillo para resolver dudas</h2><p class="lead">La propuesta acompaña al estudiante en acciones habituales dentro de un aula virtual.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🔐</div><h3>Ingresar al aula</h3><p>Reconocer dónde iniciar sesión y cómo localizar el curso.</p></div>
+<div class="card"><div class="icon">📚</div><h3>Encontrar materiales</h3><p>Identificar módulos, lecturas, presentaciones y recursos.</p></div>
+<div class="card"><div class="icon">✅</div><h3>Enviar una tarea</h3><p>Adjuntar el archivo, enviarlo y verificar el registro de entrega.</p></div>
+</div></section>
+
+<section class="problem" id="guias"><div class="wrap"><div class="section-head"><span class="kicker">04 · Mini guías</span><h2>Primeros pasos en un aula virtual</h2><p class="lead">Estas instrucciones son generales; los nombres de los botones pueden variar según la plataforma.</p></div>
+<div class="grid">
+<div class="card"><span class="tag">Guía 1</span><h3>Ubica tu curso</h3><p>Inicia sesión, entra al panel principal y selecciona el curso que deseas revisar.</p></div>
+<div class="card"><span class="tag">Guía 2</span><h3>Revisa los materiales</h3><p>Busca las secciones de contenidos o recursos y abre el documento que necesitas.</p></div>
+<div class="card"><span class="tag">Guía 3</span><h3>Comprueba tu entrega</h3><p>Después de enviar una actividad, revisa que aparezca como entregada o enviada.</p></div>
+</div></div></section>
+
+<section class="assistant" id="asistente"><div class="wrap"><div class="section-head"><span class="kicker">05 · Demostración interactiva</span><h2>Prueba AULA FÁCIL IA</h2><p class="lead">Selecciona una duda y revisa una orientación inicial. Este prototipo utiliza respuestas demostrativas, no está conectado a una plataforma universitaria.</p></div>
+<div class="chatbox"><div class="chat-title"><div class="bot">✦</div><div><strong>AULA FÁCIL IA</strong><small>Asistente de orientación · versión prototipo</small></div></div>
+<strong>¡Hola! ¿En qué necesitas ayuda?</strong>
+<div class="options">
+<button class="option" onclick="answer('task')">📤 ¿Cómo entrego una tarea?</button>
+<button class="option" onclick="answer('files')">📚 No encuentro mis materiales</button>
+<button class="option" onclick="answer('forum')">💬 ¿Cómo participo en un foro?</button>
+<button class="option" onclick="answer('grades')">📊 ¿Dónde veo mis calificaciones?</button>
+</div>
+<div class="reply" id="reply"><strong id="replyTitle"></strong><p id="replyText"></p></div>
+<p class="note">Importante: no compartas contraseñas ni datos personales. Si el problema continúa, consulta al docente o al soporte de tu universidad.</p>
+</div></div></section>
+
+<section class="wrap"><div class="section-head"><span class="kicker">06 · Sobre el proyecto</span><h2>Construido para acompañar el aprendizaje</h2><p class="lead">Proyecto colaborativo de Gestión del Aprendizaje y Cultura Digital.</p></div>
+<div class="callout"><strong>Integrantes:</strong> [Agregar nombres del equipo]<br><strong>Carrera:</strong> [Agregar carrera profesional]<br><strong>Universidad:</strong> Universidad Continental<br><strong>Contacto o redes:</strong> [Agregar enlaces del equipo]</div>
+<p class="note">Sección provisional: aquí se incorporarán las fotografías, visiones profesionales, enlaces de LinkedIn y evidencias de trabajo colaborativo.</p></section>
+
+<footer><strong>AULA FÁCIL</strong><br>Aprender a utilizar la tecnología también es parte de aprender.<br><small>Prototipo académico · Gestión del Aprendizaje y Cultura Digital</small></footer>
+<script>
+const responses={
+task:["Para entregar una tarea","1. Entra al curso correspondiente. 2. Busca la actividad o tarea. 3. Lee las indicaciones y adjunta tu archivo. 4. Pulsa «Enviar» o «Entregar». 5. Comprueba que aparezca una confirmación o estado de entrega."],
+files:["Para encontrar tus materiales","1. Abre el curso. 2. Revisa las secciones «Materiales», «Recursos» o «Contenido». 3. Selecciona el archivo que necesitas. 4. Si no aparece, consulta al docente."],
+forum:["Para participar en un foro","1. Ingresa al curso y abre la actividad de foro. 2. Lee la pregunta y las indicaciones. 3. Selecciona «Responder» o «Añadir comentario». 4. Escribe tu aporte y publícalo."],
+grades:["Para revisar tus calificaciones","1. Entra al curso. 2. Busca «Calificaciones» o «Evaluaciones». 3. Revisa los resultados publicados. 4. Si falta una nota o tienes dudas, comunícate con tu docente."]
+};
+function answer(key){document.getElementById('replyTitle').textContent=responses[key][0];document.getElementById('replyText').textContent=responses[key][1];document.getElementById('reply').classList.add('show');}
+</script>
+</body></html>
